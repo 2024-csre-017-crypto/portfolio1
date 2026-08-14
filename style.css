@@ -1,0 +1,278 @@
+@import url('https://googleapis.com');
+body{
+    background-color: rgb(211, 210, 210);
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-top: 20px;
+    padding-left: 90px;
+}
+.logo{
+    height: 60px;
+}
+#li-box{
+    display: flex;
+    flex-direction: row;
+    padding-left: 60px;
+}
+li,a{
+    text-decoration: none;
+    list-style: none;
+    color: grey;
+    margin-left: 25px;
+}
+li,a:hover{
+    color: purple;
+    font-size: 20px;
+}
+#btn-box1{
+    padding-left: 600px;
+}
+.btn1{
+    height: 40px;
+    width: 130px;
+    background-color: purple;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+.btn1:hover{
+    background-color: white;
+    color: purple;
+    border: 2px solid purple ;
+}
+main{
+    position: relative;
+    top: 100px;
+    left: 200px;
+    width: 500px;
+    height: 500px;
+}
+.sp1{
+    font-size: 70px;
+    color: rgb(49, 49, 49);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-weight: 500;
+}
+.sp2{
+    font-size: 70px;
+    color: rgb(108, 2, 134);
+    margin-left: 20px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-weight: 500;
+}
+.sp3{
+    font-size: 40px;
+    color: rgb(49, 49, 49);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-weight: 600;
+}
+p{
+    color: gray;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-weight: 600;
+}
+
+.btn2{
+    height: 40px;
+    width: 130px;
+    background-color: purple;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+.btn3{
+    height: 40px;
+    width: 130px;
+    background-color: white;
+    color: purple;
+    border: 2px solid purple;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.btn2:hover{
+    background-color: white;
+    color: purple;
+    border: 2px solid purple;
+}
+.btn3:hover{
+    background-color: purple;
+    color: white;
+}
+#btn-box2{
+    display: inline;
+}
+#btn-box3{
+    display: inline;
+    padding-left: 50px;
+}
+i{
+    color: purple;
+    font-size: 40px;
+    position: relative;
+    left: 200px;
+    top: 100px;
+    margin-left: 50px;
+}
+#img-box{
+    position: relative;
+    left: 800px;
+    bottom: 500px;
+    
+}
+img{
+    height: 600px;
+}
+
+
+@media(min-width:360px) and (max-width:480px){
+    .logo{
+        height: 20px;
+    }
+    #logo-box{
+        position: relative;
+        right: 100px;
+        bottom: 80px;
+    }
+    #li-box{
+        width: 350px;
+        display: flex;
+        flex-direction: column;
+        
+    }
+    li{
+        font-size: 10px;
+        position: relative;
+        right: 240px;
+        top: 60px;
+        margin-top: 30px;
+    }
+    .btn1{
+        position: relative;
+        right: 610px;
+        bottom: 80px;
+        height: 20px;
+        width: 60px;
+        font-size: 8px;
+    }
+    .sp1,.sp2,.sp3{
+        font-size: small;
+    }
+    p{
+        font-size: 5px;
+    }
+    #text-box{
+        position: relative;
+        bottom: 200px;
+        right: 70px;
+    }
+    .btn2{
+        position: relative;
+        bottom: 200px;
+        height: 15px;
+        width: 40px;
+        font-size: 5px;
+        right: 70px;
+    }
+    .btn3{
+        position: relative;
+        bottom: 200px;
+        height: 15px;
+        width: 40px;
+        font-size: 4px;
+        right: 60px;
+    }
+    #icon-box{
+        position: relative;
+        bottom: 500px;
+        right: 250px;
+        width: 360px;
+    }
+    i{
+        position: relative;
+        bottom: 800px;
+        font-size: 15px;
+        margin-left: 70px;
+    }
+
+
+}
+@media(min-width:481px) and (max-width:768px){
+    .logo{
+        height: 30px;
+    }
+    #logo-box{
+        position: relative;
+        right: 100px;
+        /* bottom: 80px; */
+    }
+    #li-box{
+        width: 350px;
+        
+    }
+    li{
+        font-size: 10px;
+        position: relative;
+        right: 150px;
+        margin-left: 5px;
+    }
+    .btn1{
+        position: relative;
+        right: 630px;
+        height: 20px;
+        width: 60px;
+        font-size: 8px;
+    }
+    .sp1,.sp2,.sp3{
+        font-size: 25px;
+    }
+    p{
+        font-size: 9px;
+    }
+    #text-box{
+        position: relative;
+        right: 130px;
+    }
+    .btn2{
+        position: relative;
+        height: 20px;
+        width: 60px;
+        font-size: 8px;
+        right: 130px;
+    }
+    .btn3{
+        position: relative;
+        height: 20px;
+        width: 60px;
+        font-size: 7px;
+        right: 150px;
+    }
+    #icon-box{
+        position: relative;
+        bottom: 250px;
+        right: 180px;
+        width: 360px;
+    }
+    i{
+        position: relative;
+        bottom: 800px;
+        font-size: 20px;
+        margin-left: 30px;
+    }
+    #img-box{
+        position: relative;
+        right: 500px;
+    }
+    .img{
+        position: relative;
+        right: 650px;
+        top: 350px;
+        height: 200px;
+    }
+
+
+}
